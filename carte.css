@@ -1,0 +1,22 @@
+.div_globale{
+display: flex;
+justify-content: ;
+}
+
+
+
+.carte{
+    width: 300px;
+    height: 300px;
+   border: 2px solid black;
+    text-align: center;
+   margin: 4px;
+
+}
+
+.div_resultat{
+    width: 950px;
+    height: 100px;
+    border: 2px solid black;
+
+}

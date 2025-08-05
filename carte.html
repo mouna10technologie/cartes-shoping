@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="carte.css">
+</head>
+<body>
+<div class="div_globale">
+<div class="carte"> 
+    <img src="https://www.a-qui-s.fr/le-blog/wp-content/uploads/2018/08/7-eastpack.jpg" alt="cartable1" width="100px" height="100px">
+    <h3>cartable 1</h3>
+    <p>100 dh</p>
+    
+    <button>ajouter</button>
+</div>
+
+
+<div class="carte"> 
+    <img src="https://slimages.macysassets.com/is/image/MCY/products/4/optimized/14563634_fpx.tif?op_sharpen=1&wid=700&hei=855&fit=fit,1" alt="cartable 2" width="100px" height="100px">
+    <h3> cartable 2</h3>
+    <p>170 dh</p>
+    
+    <button>ajouter</button>
+</div>
+
+<div class="carte"> 
+    <img src="https://tse3.mm.bing.net/th/id/OIP.e8IM4nDo0GMMiKpCy7Hi2gHaJC?pid=ImgDet&w=474&h=578&rs=1&o=7&rm=3" alt="cartable 3" width="100px" height="100px">
+    <h3>cartable 3</h3>
+    <p> 190 dh</p>
+   
+    <button>ajouter</button>
+    
+</div>
+</div>
+
+<div class="div_resultat" id="div_resultat">
+<h3> les produits ajoutées:</h3>
+<ul id="listes_produits"></ul>
+<p id="somme">total:<span id="spanTotal"></span></p>
+</div>
+<script>
+let total = 0;
+  const panierListe = document.getElementById("panierListe");
+  const totalAffiche = document.getElementById("total");
+
+  function ajouterAuPanier(nomProduit, prixProduit) {
+    const nouvelElement = document.createElement("li");
+    nouvelElement.textContent = nomProduit + " - " + prixProduit + " dh";
+    panierListe.appendChild(nouvelElement);
+
+    total += prixProduit;
+    totalAffiche.textContent = total;
+
+}
+
+
+
+
+
+
+
+</script>
+
+
+
+
+
+
+
+    
+</body>
+</html>
